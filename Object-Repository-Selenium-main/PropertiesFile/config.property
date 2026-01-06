@@ -1,0 +1,15 @@
+ChromeDriver = D:\Automation\Object-Repository\ChromeBrowserJAR\chromedriver.exe
+
+EdgeDriver =D:\\Automation\\DropDownListItems\\Edge_Browser_JAR\\msedgedriver.exe
+
+FireFoxDriver = D:\Automation\Object-Repository\FireFoxJars\geckodriver.exe
+
+baseUrl = https://www.login.hiox.com/
+
+Uname = log_email
+
+psd = log_password
+
+SignIn = //input[@name='log_submit']
+
+ExcelPath = "D:/Automation/Object-Repository/ExcelFolder/Book 6.xlsx";
